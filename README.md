@@ -50,4 +50,4 @@ The following code is currently deployed and causing issues. Your job is to iden
 
 ---
 
-**Note**: The broken code will be provided separately. Your job is to identify ALL issues and implement fixes with proper explanations.
+**Note**:Your job is to identify ALL issues and implement fixes with proper explanations.
